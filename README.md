@@ -1,6 +1,6 @@
 # NOX 畫室：統一風格圖像產生的 Agent
 
-暗色、酷、極簡的圖像 Agent，規則設計給 **Claude 專案（Projects）** 使用，以 SVG 產生作品。
+暗色、酷、極簡的圖像 Agent，規則設計給 **Claude 專案** 使用，以 SVG 產生作品。
 
 ## 結構
 - `project/instructions.md`：專案指示
